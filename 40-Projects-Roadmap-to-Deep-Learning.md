@@ -2,7 +2,7 @@
  * [x] MNIST Digit Classification: [Dataset] [invalid URL removed]
  * [x] Fashion-MNIST Classification: [Dataset] https://www.kaggle.com/zalando-research/fashionmnist
  * [ ] CIFAR-10 Image Classification: [Dataset] https://www.cs.toronto.edu/~kriz/cifar.html
- * [ ] Boston Housing Price Prediction: [Dataset] https://www.kaggle.com/c/boston-housing
+ * [x] Boston Housing Price Prediction: [Dataset] https://www.kaggle.com/c/boston-housing
  * [x] Iris Species Classification: [Dataset] https://archive.ics.uci.edu/ml/datasets/iris
 ## Convolutional Neural Networks (CNNs)
  * [ ] ImageNet Classification: [Dataset] https://www.image-net.org/
